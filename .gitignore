@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local raw data
+data/raw/
